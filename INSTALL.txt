@@ -1,0 +1,62 @@
+
+======================================
+  متطلبات تشغيل المشروع
+  POS System - Requirements
+======================================
+
+[ 1 ] Python 3.10 أو أحدث
+      تحميل: https://www.python.org/downloads/
+      عند التثبيت: ضع علامة على "Add Python to PATH"
+
+--------------------------------------
+[ 2 ] المكتبات المطلوبة
+--------------------------------------
+
+افتح CMD داخل مجلد المشروع واكتب هذا الأمر مرة واحدة:
+
+    pip install fastapi "uvicorn[standard]" python-escpos pyserial
+
+--------------------------------------
+[ 3 ] تفاصيل كل مكتبة
+--------------------------------------
+
+  fastapi          - إطار العمل للـ API
+  uvicorn          - السيرفر (يشغل FastAPI)
+  python-escpos    - للطباعة على الطابعة الحرارية USB
+  pyserial         - للطباعة على COM Port / Bluetooth
+
+المكتبات التي تثبت تلقائياً مع ما فوق:
+  pydantic         - مع fastapi
+  starlette        - مع fastapi
+  anyio            - مع uvicorn
+  httptools        - مع uvicorn
+  websockets       - مع uvicorn
+  python-multipart - مع uvicorn
+  pyusb            - مع python-escpos
+
+--------------------------------------
+[ 4 ] تشغيل المشروع
+--------------------------------------
+
+  الطريقة السهلة:  شغّل run.bat مباشرة
+  
+  أو من CMD:
+    cd C:\path\to\shop
+    python main.py
+
+  الرابط على الحاسبة : https://localhost:8000
+  الرابط على الموبايل: https://192.168.X.X:8000
+  (الـ IP يظهر في CMD عند التشغيل)
+
+--------------------------------------
+[ 5 ] ملاحظة الطابعة الحرارية USB
+--------------------------------------
+
+  قد تحتاج تثبيت Zadig لتغيير درايفر الطابعة:
+  https://zadig.akeo.ie/
+  اختر طابعتك → Install WinUSB Driver
+
+  للحصول على Vendor ID و Product ID:
+  Device Manager → Universal Serial Bus → طابعتك → Properties → Details
+
+======================================
